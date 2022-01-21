@@ -5,9 +5,9 @@
 * Struggles: Still a bit sick with COVID, but better than yesterday
 * Plans: Start work on P2 early
 ### Payal
-* Update: Studying for PD1.
-* Struggles: Managing Time.
-* Plans: to complete p1.
+* Update: Worked on P1.
+* Struggles: Triggers and testing.
+* Plans: Study for PD1, start work on P2.
 ### Conner
 * Update: Finished and presented P1
 * Struggles: None
