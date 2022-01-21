@@ -2,7 +2,7 @@
 
 ### Zain
 * Update: Presented P1, studying for PD1 re-take
-* Struggles: Still a bit sick with COVID
+* Struggles: Still a bit sick with COVID, but better than yesterday
 * Plans: Start work on P2 early
 ### Payal
 * Update: Studying for PD1.
