@@ -9,9 +9,9 @@
 * Struggles: Managing Time.
 * Plans: to complete p1.
 ### Conner
-* Update: Studied for QC and worked on P1
-* Struggles: Time management
-* Plans: Finish P1
+* Update: Finished and presented P1
+* Struggles: None
+* Plans: Study for PD1 retake, start work on P2, and study for quizzes
 ### Rodolfo
 * Update: Studying material for PD1 and project 1
 * Struggles: None
