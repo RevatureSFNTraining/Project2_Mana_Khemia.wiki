@@ -15,7 +15,7 @@
 ### Rodolfo
 * Update: Finished slides for project1 and presented.
 * Struggles: None
-* Plans: Continue studying for PD1 and work on project2
+* Plans: Study material for quizzes next week, projec2 and PD1.
 ### Clayten
 * Update: Worked on p1 
 * Struggles: none
