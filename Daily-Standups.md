@@ -19,6 +19,6 @@
 ### Clayten
 * Update: Worked on p1 
 * Struggles: none
-* Plans: finish p1 and presentation slides
+* Plans: study pd1 and do quizzes
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
