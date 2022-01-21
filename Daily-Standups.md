@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Study for PD1 retake, start work on P2, and study for quizzes
 ### Rodolfo
-* Update: Studying material for PD1 and project 1
+* Update: Finished slides for project1 and presented.
 * Struggles: None
-* Plans: Continue studying for PD1 and work on project 1
+* Plans: Continue studying for PD1 and work on project2
 ### Clayten
 * Update: Worked on p1 
 * Struggles: none
