@@ -1,9 +1,9 @@
-# Jan 19th, 2022
+# Jan 21th, 2022
 
 ### Zain
-* Update: Finished most Experience Cloud and programmatic things for P1
+* Update: Presented P1, studying for PD1 re-take
 * Struggles: Still a bit sick with COVID
-* Plans: Finish P1
+* Plans: Start work on P2 early
 ### Payal
 * Update: Studying for PD1.
 * Struggles: Managing Time.
