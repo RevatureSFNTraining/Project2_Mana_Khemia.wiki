@@ -1,8 +1,8 @@
-# Jan 21th, 2022
+# Jan 24th, 2022
 
 ### Zain
-* Update: Presented P1, studying for PD1 re-take
-* Struggles: Still a bit sick with COVID, but better than yesterday
+* Update: Studying for PD1 re-take and QC
+* Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
 * Update: Worked on P1.
