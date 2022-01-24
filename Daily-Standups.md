@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: to start P2.
 ### Conner
-* Update: Finished and presented P1
+* Update: Studied Aura Framework, reviewed PD1, and studied for quizzes
 * Struggles: None
-* Plans: Study for PD1 retake, start work on P2, and study for quizzes
+* Plans: Study for PD1 retake, work on P2, and study for QC
 ### Rodolfo
 * Update: Finished slides for project1 and presented.
 * Struggles: None
