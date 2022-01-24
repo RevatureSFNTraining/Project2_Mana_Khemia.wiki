@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Study material for quizzes next week, projec2 and PD1.
 ### Clayten
-* Update: Worked on p1 
+* Update: Study for quiz and pd1 
 * Struggles: none
-* Plans: study pd1 and quizzes
+* Plans: project 2
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
