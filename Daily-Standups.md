@@ -5,9 +5,9 @@
 * Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
-* Update: Worked on P1.
-* Struggles: Triggers and testing.
-* Plans: Study for PD1, start work on P2.
+* Update: Studying for QC and Quiz and Completed P1.
+* Struggles: None.
+* Plans: to start P2.
 ### Conner
 * Update: Finished and presented P1
 * Struggles: None
