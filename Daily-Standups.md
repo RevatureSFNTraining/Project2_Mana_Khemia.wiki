@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: to start P2.
 ### Conner
-* Update: Studied Aura Framework, reviewed PD1, and studied for quizzes
+* Update: Studied Aura Framework for QC and reviewed for PD1
 * Struggles: None
-* Plans: Study for PD1 retake, work on P2, and study for QC
+* Plans: Study for PD1 retake and work on P2
 ### Rodolfo
 * Update: Studying for quizzes, QC and PD1
 * Struggles: None
