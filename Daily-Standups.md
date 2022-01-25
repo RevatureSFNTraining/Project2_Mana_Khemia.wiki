@@ -5,7 +5,7 @@
 * Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
-* Update: Studying for QC and Quiz and Completed P1.
+* Update: Studying for QC and PD1.
 * Struggles: None.
 * Plans: to start P2.
 ### Conner
