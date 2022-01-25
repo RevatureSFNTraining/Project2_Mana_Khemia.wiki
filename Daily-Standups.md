@@ -1,7 +1,7 @@
-# Jan 24th, 2022
+# Jan 25th, 2022
 
 ### Zain
-* Update: Studying for PD1 re-take and QC
+* Update: Studying for PD1 re-take, working on P2
 * Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
