@@ -5,9 +5,9 @@
 * Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
-* Update: Studying for QC and PD1.
+* Update: Studying for PD1.
 * Struggles: None.
-* Plans: to start P2.
+* Plans: work on P2.
 ### Conner
 * Update: Studied Aura Framework for QC and reviewed for PD1
 * Struggles: None
