@@ -13,7 +13,7 @@
 * Struggles: None
 * Plans: Study for PD1 retake and work on P2
 ### Rodolfo
-* Update: Studying for QC and PD1
+* Update: Studying for PD1 and project2
 * Struggles: None
 * Plans: Work on project2 and take PD1 this week
 ### Clayten
