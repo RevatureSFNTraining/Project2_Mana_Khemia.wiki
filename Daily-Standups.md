@@ -17,7 +17,7 @@
 * Struggles: None
 * Plans: Work on project2 and take PD1 this week
 ### Clayten
-* Update: studied for pd1 and qc 
+* Update: getting org setup for p2
 * Struggles: none
 * Plans: project 2
 
