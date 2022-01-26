@@ -1,7 +1,7 @@
-# Jan 25th, 2022
+# Jan 26th, 2022
 
 ### Zain
-* Update: Studying for PD1 re-take, working on P2
+* Update: Working on P2, detailing work to be done and actually starting programming
 * Struggles: N/A
 * Plans: Start work on P2 early
 ### Payal
