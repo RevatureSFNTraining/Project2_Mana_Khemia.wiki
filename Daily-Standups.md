@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Work on project2 and take PD1 this week
 ### Clayten
-* Update: getting org setup for p2
+* Update: Work on p2
 * Struggles: none
-* Plans: project 2
+* Plans: project 2 and pd1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
