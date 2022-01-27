@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: Retake PD1 and work on P2.
 ### Conner
-* Update: Worked on P2 and reviewed for PD1
+* Update: Worked on P2 and studied for PD1
 * Struggles: None
-* Plans: Study for PD1 retake and work on P2
+* Plans: Work on P2, finish org set up, and study for PD1 retake 
 ### Rodolfo
 * Update: Studying for PD1 and project2
 * Struggles: None
