@@ -1,9 +1,9 @@
-# Jan 26th, 2022
+# Jan 27th, 2022
 
 ### Zain
-* Update: Working on P2, detailing work to be done and actually starting programming
-* Struggles: N/A
-* Plans: Start work on P2 early
+* Update: Working on P2, HOPEFULLY our package-based development setup is working
+* Struggles: Trying to make sure my code is flexible when the rest of the development isn't done yet is hard
+* Plans: Finish up my P2 work over the weekend
 ### Payal
 * Update: Studying for PD1.
 * Struggles: None.
