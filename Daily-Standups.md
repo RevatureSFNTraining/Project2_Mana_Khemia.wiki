@@ -5,9 +5,9 @@
 * Struggles: Trying to make sure my code is flexible when the rest of the development isn't done yet is hard
 * Plans: Finish up my P2 work over the weekend
 ### Payal
-* Update: Studying for PD1.
+* Update: Studying for PD1, Worked on p2.
 * Struggles: None.
-* Plans: work on P2.
+* Plans: Retake PD1 and work on P2.
 ### Conner
 * Update: Worked on P2 and reviewed for PD1
 * Struggles: None
