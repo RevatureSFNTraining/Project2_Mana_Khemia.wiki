@@ -11,7 +11,7 @@
 ### Conner
 * Update: Worked on P2 and studied for PD1
 * Struggles: None
-* Plans: Work on P2, finish org set up, and study for PD1 retake 
+* Plans: Work on P2, study for quizzes and QC, study for PD1 retake, and do more practice tests in prep for retake
 ### Rodolfo
 * Update: Studying for PD1 and project2
 * Struggles: None
