@@ -1,8 +1,8 @@
-# Jan 27th, 2022
+# Jan 28th, 2022
 
 ### Zain
-* Update: Working on P2, HOPEFULLY our package-based development setup is working
-* Struggles: Trying to make sure my code is flexible when the rest of the development isn't done yet is hard
+* Update: Working on P2, triggers are almost done at this point
+* Struggles: Some struggles in trying to programatically use Chatter, but I think it's been straightened out now
 * Plans: Finish up my P2 work over the weekend
 ### Payal
 * Update: Studying for PD1, Worked on p2.
