@@ -5,9 +5,9 @@
 * Struggles: Some struggles in trying to programatically use Chatter, but I think it's been straightened out now
 * Plans: Finish up my P2 work over the weekend
 ### Payal
-* Update: Studying for PD1, Worked on p2.
-* Struggles: None.
-* Plans: Retake PD1 and work on P2.
+* Update: Studying this week's material, Worked on p2, studied for PD1.
+* Struggles: Understanding package-based development.
+* Plans: Retake PD1 and complete P2.
 ### Conner
 * Update: Worked on P2 and studied for PD1
 * Struggles: None
