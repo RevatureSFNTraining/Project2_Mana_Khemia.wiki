@@ -17,7 +17,7 @@
 * Struggles: None
 * Plans: Work on project2 and take PD1 this week
 ### Clayten
-* Update: Work on p2
+* Update: Worked on p2 and studied pd1
 * Struggles: none
 * Plans: project 2 and pd1
 
