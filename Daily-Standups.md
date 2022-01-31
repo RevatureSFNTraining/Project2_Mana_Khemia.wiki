@@ -5,9 +5,9 @@
 * Struggles: Some struggles in trying to programatically use Chatter, but it's been straightened out now
 * Plans: Finish up my P2 work
 ### Payal
-* Update: Studying this week's material, Worked on p2, studied for PD1.
-* Struggles: Understanding package-based development.
-* Plans: Retake PD1 and complete P2.
+* Update: Worked on LWC and Aura component, Prepared for Quiz, Studied for PD1.
+* Struggles: Package deployment is confusing
+* Plans: to finish P2 and prepare for QC.
 ### Conner
 * Update: Worked on P2 and studied for PD1
 * Struggles: None
