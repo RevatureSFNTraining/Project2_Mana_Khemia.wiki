@@ -1,9 +1,9 @@
-# Jan 28th, 2022
+# Jan 31st, 2022
 
 ### Zain
-* Update: Working on P2, triggers are almost done at this point
-* Struggles: Some struggles in trying to programatically use Chatter, but I think it's been straightened out now
-* Plans: Finish up my P2 work over the weekend
+* Update: Working on P2, triggers are finished, need to work on Aura/LWC now
+* Struggles: Some struggles in trying to programatically use Chatter, but it's been straightened out now
+* Plans: Finish up my P2 work
 ### Payal
 * Update: Studying this week's material, Worked on p2, studied for PD1.
 * Struggles: Understanding package-based development.
