@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Work on P2, study for quizzes and QC, study for PD1 retake, and do more practice tests in prep for retake
 ### Rodolfo
-* Update: Studying for PD1 and project2
+* Update: Studying for PD1 and quiz and worked on project2 homepage
 * Struggles: None
-* Plans: Work on project2 and take PD1 this week
+* Plans: Finish homepage and retake PD1 this week
 ### Clayten
 * Update: Worked on p2 and studied pd1
 * Struggles: none
