@@ -9,9 +9,9 @@
 * Struggles: Package deployment is confusing and some struggles in testing the helper class. 
 * Plans: to finish P2.
 ### Conner
-* Update: Worked on P2 and studied for PD1 and quizzes
+* Update: Worked on P2 and studied for PD1 and QC
 * Struggles: None
-* Plans: Work on P2, study for QC, study for PD1 retake, and do more practice tests in prep for retake
+* Plans: Work on P2, study for PD1 retake, and do more practice tests in prep for retake
 ### Rodolfo
 * Update: Studying for PD1 and quiz and worked on project2 homepage
 * Struggles: None
