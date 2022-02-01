@@ -1,8 +1,8 @@
-# Jan 31st, 2022
+# Feb 1st, 2022
 
 ### Zain
 * Update: Working on P2, triggers are finished, need to work on Aura/LWC now
-* Struggles: Some struggles in trying to programatically use Chatter, but it's been straightened out now
+* Struggles: Some struggles in trying to programatically use Chatter and handle testing
 * Plans: Finish up my P2 work
 ### Payal
 * Update: Worked on LWC and Aura component, Prepared for Quiz, Studied for PD1.
