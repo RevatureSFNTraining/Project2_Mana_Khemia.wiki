@@ -9,9 +9,9 @@
 * Struggles: Package deployment is confusing. 
 * Plans: to finish P2.
 ### Conner
-* Update: Worked on P2 and studied for PD1 and QC
-* Struggles: None
-* Plans: Work on P2, study for PD1 retake, and do more practice tests in prep for retake
+* Update: Worked on P2
+* Struggles: VS Code forgot all of my orgs for the main org
+* Plans: Work on and finish P2: site and presentation
 ### Rodolfo
 * Update: Studying for PD1 and quiz and worked on project2 homepage
 * Struggles: None
