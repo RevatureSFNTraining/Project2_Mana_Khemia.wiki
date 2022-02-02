@@ -5,8 +5,8 @@
 * Struggles: Some struggles in trying to programatically use Chatter and handle testing
 * Plans: Finish up my P2 work
 ### Payal
-* Update: worked on P2, Studied for PD1 and QC.
-* Struggles: Package deployment is confusing and some struggles in testing the helper class. 
+* Update: worked on P2.
+* Struggles: Package deployment is confusing. 
 * Plans: to finish P2.
 ### Conner
 * Update: Worked on P2 and studied for PD1 and QC
