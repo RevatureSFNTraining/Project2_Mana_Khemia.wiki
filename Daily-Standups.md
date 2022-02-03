@@ -1,4 +1,4 @@
-# Feb 2nd, 2022
+# Feb 3rd, 2022
 
 ### Zain
 * Update: Working on P2, triggers and all testing are finished, along with most of LWC
@@ -10,8 +10,8 @@
 * Plans: to finish P2.
 ### Conner
 * Update: Worked on P2
-* Struggles: VS Code forgot all of my orgs for the main org
-* Plans: Work on and finish P2: site and presentation
+* Struggles: Close to the deadline on P2
+* Plans: Work on and finish P2: site and presentation and present P2
 ### Rodolfo
 * Update: Studying for PD1 and quiz and worked on project2 homepage
 * Struggles: None
