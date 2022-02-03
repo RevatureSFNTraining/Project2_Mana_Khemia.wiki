@@ -5,8 +5,8 @@
 * Struggles: Some testing on my trigger is impossible as is
 * Plans: Finish up my P2 work
 ### Payal
-* Update: worked on P2.
-* Struggles: Package deployment is confusing. 
+* Update: Last minute fixing, Work on presentation.
+* Struggles: None. 
 * Plans: to finish P2.
 ### Conner
 * Update: Worked on P2
