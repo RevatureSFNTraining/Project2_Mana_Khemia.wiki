@@ -1,9 +1,9 @@
-# Feb 3rd, 2022
+# Feb 4th, 2022
 
 ### Zain
-* Update: Working on P2, triggers and all testing are finished, along with most of LWC
-* Struggles: Some testing on my trigger is impossible as is
-* Plans: Finish up my P2 work
+* Update: Finished P2; it went pretty well!
+* Struggles: N/A
+* Plans: Continue studying for PD1 retake (which should be early next week)
 ### Payal
 * Update: Last minute fixing, Work on presentation.
 * Struggles: None. 
