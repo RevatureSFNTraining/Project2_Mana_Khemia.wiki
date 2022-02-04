@@ -5,9 +5,9 @@
 * Struggles: N/A
 * Plans: Continue studying for PD1 retake (which should be early next week)
 ### Payal
-* Update: Last minute fixing, Work on presentation.
+* Update: Finished presentation for p2, Studying for PD1 retake.
 * Struggles: None. 
-* Plans: to finish P2.
+* Plans: to retake PD1.
 ### Conner
 * Update: Worked on P2
 * Struggles: Close to the deadline on P2
