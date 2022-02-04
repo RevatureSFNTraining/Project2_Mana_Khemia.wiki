@@ -9,9 +9,9 @@
 * Struggles: None. 
 * Plans: to retake PD1.
 ### Conner
-* Update: Worked on P2
-* Struggles: Close to the deadline on P2
-* Plans: Work on and finish P2: site and presentation and present P2
+* Update: Finished and presented P2
+* Struggles: None
+* Plans: Study for PD1
 ### Rodolfo
 * Update: Studying for PD1 and quiz and worked on project2 homepage
 * Struggles: None
